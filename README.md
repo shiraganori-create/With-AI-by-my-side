@@ -1,8 +1,6 @@
-# With-AI-by-my-side
-
 # With AI by My Side
 
-**Repository companion documents: draft edition, 2026-12-05.** This README and the citation metadata are new navigation material, separate from the approved A02 article texts. Public release and the license decision remain pending.
+**Repository companion documents, 2026-12-05.** This README and the citation metadata are finalized publication companions, separate from the approved A02 article texts. Finalizing these documents does not itself constitute a public release.
 
 ## Overview
 
@@ -72,13 +70,15 @@ The public author name used in these articles is **shiraganori**. No affiliation
 ## Version History
 
 - **A02, 2026-12-04:** approved English article-content edition supplied for this repository.
-- **Companion draft, 2026-12-05:** repository navigation and draft citation metadata, separate from article content. It does not create a new scholarly title or revise the A02 bodies.
+- **Publication companions, 2026-12-05:** finalized repository navigation and citation metadata, separate from article content. It does not create a new scholarly title or revise the A02 bodies.
 
 The article bodies and three figures are preserved byte-for-byte in `BODY/` and `FIGURES/`. Their filenames, line endings, wording, and existing references are not rewritten. Version-specific citations should identify a full commit SHA and file path; a branch URL tracks a changing version. Tags and releases require a separate decision, and none is represented here as a completed public release.
 
 ## Citation and License
 
-`CITATION.cff` is draft metadata for the series, not an assertion of peer-reviewed publication. Cite the public author name, series or exact part title, A02 edition, and the specific commit/file used. No DOI has been assigned in this repository's metadata. No new reuse license is granted by this README or the citation draft; license selection remains pending. Statements already in the approved articles are preserved, not reinterpreted as a new blanket license for every included or cited work. Third-party material may have separate rights.
+`CITATION.cff` provides citation metadata for the series; it does not assert peer-reviewed publication. Cite the public author name, series or exact part title, A02 edition, and the specific commit/file used. No DOI has been assigned in this repository's metadata.
+
+Lawful reading and quotation are permitted. The author does not seek to restrict implementation or application of the methodologies and design principles described in the series. Copyright in the article texts and figures is retained. No new blanket license is granted, and no `LICENSE` file is provided. This policy does not grant a blanket right to reproduce, distribute, or adapt the texts or figures. Statements already in the approved articles remain unchanged; third-party material may have separate rights.
 
 ### Historical reference guide
 
