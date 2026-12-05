@@ -1,0 +1,16 @@
+# Draft companion citation metadata; public release and license remain pending.
+cff-version: 1.2.0
+message: "Draft metadata: cite the A02 series and the exact commit/file used. Public release is not approved by this file."
+title: "With AI by My Side"
+authors:
+  - name: "shiraganori"
+version: "A02"
+url: "https://github.com/shiraganori-create/With-AI-by-my-side"
+preferred-citation:
+  type: generic
+  title: "With AI by My Side"
+  authors:
+    - name: "shiraganori"
+  year: 2026
+  version: "A02"
+  url: "https://github.com/shiraganori-create/With-AI-by-my-side"
